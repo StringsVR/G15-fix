@@ -1,0 +1,2 @@
+rfkill unblock all
+intel_idle.max_cstate=1
